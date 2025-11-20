@@ -1,0 +1,17 @@
+#include <iostream>
+using namespace std;
+void Smallnum(int n, int arr[]){
+    int smallnumber = arr[0];
+    for(int i = 1; i < n; i++){
+        if(arr[i] < smallnumber){
+            smallnumber = arr[i];
+        }
+    }
+    cout << "smallest number : " << smallnumber << endl;
+}
+int main() {
+    int n = 6;
+    int arr[6] = {2,3,1,6,9,7}; 
+    Smallnum(n,arr);
+    return 0;
+}
